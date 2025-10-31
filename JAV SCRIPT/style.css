@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button{
+    margin: 15px;
+    padding: 15px;
+    background-color: #ebb1bc;
+    border-radius: 20px;
+}
